@@ -111,6 +111,12 @@ footer .social-info{
     gap: 2rem;
     
 }
+
+footer .social:hover>.icon {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
 footer a {
     text-decoration: none;
     color: var(--color-text);
@@ -119,4 +125,23 @@ footer a {
 .small {
     font-size: var(--fs-small);
     color: var(--color-text-muted);
+}
+
+.mail {
+    position: relative;
+}
+
+.mail::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+.mail:hover::after {
+    width: 100%;
 }
