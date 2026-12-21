@@ -1,25 +1,35 @@
-
 /* --------- headings --------- */
-h1, h2 {
-    font-family: "Space Grotesk", sans-serif;
-    font-weight: 700;
+h1,
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
 }
-h3, h4, h5 {
-    font-family: "Space Grotesk", sans-serif;
-    font-weight: 500;
+
+h3,
+h4,
+h5 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
 }
 
 
 body {
+  box-sizing: border-box;
+  overflow-x: hidden;
   background-color: var(--color-bg);
   margin: 0;
   color: var(--color-text-muted);
   font-size: var(--fs-body);
   font-family: "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
 }
 
-.technical{
-    font-family: "IBM Plex Mono", monospace;
+.technical {
+  font-family: "IBM Plex Mono", monospace;
 }
 
 body::before {
@@ -28,11 +38,9 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: radial-gradient(
-    circle 500px at 10% 50%,
-    color-mix(in srgb, var(--color-primary) 10%, transparent),
-    transparent
-  );
+  background: radial-gradient(circle 500px at 10% 50%,
+      color-mix(in srgb, var(--color-primary) 10%, transparent),
+      transparent);
 }
 
 body::after {
@@ -56,8 +64,10 @@ body::after {
 }
 
 main {
-  box-sizing: border-box; /* padding is included in max-width */
+  box-sizing: border-box;
+  /* padding is included in max-width */
   max-width: var(--container-width);
-  margin-inline: auto; /* centers main */
+  margin-inline: auto;
+  /* centers main */
   padding-inline: var(--space-page);
 }

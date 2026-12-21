@@ -1,4 +1,5 @@
 header {
+    box-sizing: border-box;
     position: sticky;
     top: 0;
     z-index: 10;
@@ -6,26 +7,23 @@ header {
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--color-border);
     height: 4rem;
-    /* fixed: .hero uses calc(100vh - 4rem) */
+    width: 100dvw;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* empty side margin of main + main's own padding = same left edge */
-    padding-inline: calc(max(0px, (100% - var(--container-width)) / 2) + var(--space-page));
+    padding-inline: 3rem;
+    margin: 0;
 }
 
 header::after {
     content: "";
     position: absolute;
-    /* header is sticky, so it is the reference */
     left: 0;
     bottom: -1px;
-    /* covers the 1px border-bottom */
     width: 100%;
     height: 2px;
     background: var(--color-primary);
     transform-origin: left;
-    /* the bar grows from the left */
     transform: scaleX(0);
     animation: scroll-progress linear both;
     animation-timeline: scroll(root);
@@ -60,12 +58,65 @@ header .socials a {
     padding: 10px;
 }
 
-header .socials img {
+.icon {
     width: 28px;
     height: 28px;
 }
 
-/* TEMPORARY */
-body {
-    margin-bottom: 2rem;
+.footer-contact a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: fit-content;
+}
+
+footer{
+    background-color: var(--color-sec-bg);
+    backdrop-filter: blur(8px);
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    margin-inline: auto;
+    padding: 3rem 2rem;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+footer .main-content{
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .social{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1rem;
+    border-top: 1px solid var(--color-border);
+}
+
+footer .social:last-child{
+    border-bottom: 1px solid var(--color-border);
+}
+
+footer .social-info{
+    display: flex;
+    gap: 2rem;
+    
+}
+footer a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+.small {
+    font-size: var(--fs-small);
+    color: var(--color-text-muted);
 }
