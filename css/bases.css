@@ -1,0 +1,20 @@
+body {
+  background-color: var(--color-bg);
+  background-image: radial-gradient(var(--color-border) 0px, transparent 2px); /* dot grid */
+  background-size: 24px 24px;   /* one dot every 24px */
+  margin: 0;
+  color: var(--color-text);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    circle 500px at 10% 50%,
+    color-mix(in srgb, var(--color-primary) 10%, transparent),
+    transparent
+  );
+}

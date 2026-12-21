@@ -1,0 +1,17 @@
+
+:root {
+  /* Background and text */
+  --color-bg: #07090a;           /* page background */
+  --color-text: #e6ece9;         /* main text */
+  --color-header-bg: color-mix(in srgb, var(--color-bg) 80%, transparent);
+
+  /* Accents */
+  --color-primary: #19d68f;      /* main accent: buttons, links, section labels */
+  --color-secondary: #2cc9d4;    /* secondary accent: tags, details */
+  --color-tertiary: #a6e35a;     /* tertiary accent: tags, details */
+
+  /* Surfaces and muted text */
+  --color-surface: #0c1110;      /* cards and terminal background */
+  --color-border: #1a2421;       /* borders and dividers */
+  --color-text-muted: #8a9893;   /* secondary text */
+}

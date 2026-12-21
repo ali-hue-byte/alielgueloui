@@ -1,12 +1,76 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Ali EL GUELOUI</title>
+    <link rel="stylesheet" href="css/pages/home-page.css">
+    <link rel="stylesheet" href="css/main.css">
 </head>
+
 <body>
-    <h1>Ali EL GUELOUI</h1>
-    <p>Mon portfolio est en cours de construction.</p>
+    <div class="container">
+        <header>
+            <a href="#" class="logo"><span class="green">root</span>@AliElgueloui</a>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="main-text">
+                    <p class="system-status">
+                        SYSTEM.STATUS : ONLINE
+                    </p>
+                    <h1 id="name-home">
+                        Ali EL GUELOUI
+                    </h1>
+                    <p>
+                        Etudiant en BUT informatique à l'IUT de Montreuil
+                    </p>
+                    <p>
+                        Je m'intéresse à
+                        <span class="rotator">
+                            <span class="word in">Cybersécurité</span>
+                            <span class="word">Bas niveau</span>
+                            <span class="word">Développement</span>
+                            <span class="word">Systèmes</span>
+                            <span class="word">Mathématiques</span>
+                            <span class="word">Aérospacial</span>
+                        </span>
+                    </p>
+                </div>
+
+                <div class="terminal">
+                    <div class="terminal-bar">
+                        <span class="terminal-dot terminal-dot--red"></span>
+                        <span class="terminal-dot terminal-dot--yellow"></span>
+                        <span class="terminal-dot terminal-dot--green"></span>
+                        <span class="terminal-title">root@ali-dev: ~</span>
+                    </div>
+
+                    <div class="terminal-body">
+                        <p class="terminal-line">system.boot()</p>
+                        <p class="terminal-line">initializing core_modules...</p>
+
+                        <p class="terminal-progress">
+                            [<span class="progress"><span class="progress-fill"></span></span>] <span
+                                class="percent"></span>
+                        </p>
+
+                        <p class="terminal-line">identity: computer science student</p>
+                        <p class="terminal-line">location : Paris_area</p>
+                        <p class="terminal-line">target_lock: [cybersecurity, dev, low_level, systems]</p>
+                        <p class="terminal-prompt">&gt; root@ali:~# <span class="cursor"></span></p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+    <footer>
+
+    </footer>
+    <script src="js/rotator.js"></script>
 </body>
+
 </html>
