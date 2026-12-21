@@ -1,8 +1,9 @@
+
 body {
   background-color: var(--color-bg);
-
   margin: 0;
-  color: var(--color-text);
+  color: var(--color-text-muted);
+  font-size: var(--fs-body);
 }
 
 body::before {
@@ -26,6 +27,21 @@ body::after {
   pointer-events: none;
   background-image: radial-gradient(color-mix(in srgb, var(--color-text) 15%, transparent) 1px, transparent 1px);
   background-size: 24px 24px;
-  -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, transparent 10%, #000 100%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, transparent 35%, #000 100%);
   mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, transparent 35%, #000 100%);
+}
+
+.green {
+  color: var(--color-primary);
+}
+
+.important {
+  color: var(--color-text);
+}
+
+main {
+  box-sizing: border-box; /* padding is included in max-width */
+  max-width: var(--container-width);
+  margin-inline: auto; /* centers main */
+  padding-inline: var(--space-page);
 }

@@ -2,21 +2,24 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--color-header-bg);
+  background: var(--color-sec-bg);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
-  height: 4rem;
+  height: 4rem; /* fixed: .hero uses calc(100vh - 4rem) */
   display: flex;
   align-items: center;
   justify-content: start;
-  padding-inline: 2rem;
-}
-
-.green{
-    color: var(--color-primary);
+  /* empty side margin of main + main's own padding = same left edge */
+  padding-inline: calc(max(0px, (100% - var(--container-width)) / 2) + var(--space-page));
 }
 
 header a {
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
+  font-size: var(--fs-small);
+}
+
+/* TEMPORARY */
+body {
+  margin-bottom: 2rem;
 }

@@ -1,17 +1,26 @@
-
 :root {
-  /* Background and text */
-  --color-bg: #07090a;           /* page background */
-  --color-text: #e6ece9;         /* main text */
-  --color-header-bg: color-mix(in srgb, var(--color-bg) 80%, transparent);
+    /* Background and text */
+    --color-bg: #07090a; /* page background */
+    --color-text: #e6ece9; /* main text */
+    --color-sec-bg: color-mix(in srgb, var(--color-bg) 80%, transparent);
 
-  /* Accents */
-  --color-primary: #19d68f;      /* main accent: buttons, links, section labels */
-  --color-secondary: #2cc9d4;    /* secondary accent: tags, details */
-  --color-tertiary: #a6e35a;     /* tertiary accent: tags, details */
+    /* Accents */
+    --color-primary: #19d68f; /* main accent: buttons, links, section labels */
+    --color-secondary: #2cc9d4; /* secondary accent: tags, details */
+    --color-tertiary: #a6e35a; /* tertiary accent: tags, details */
 
-  /* Surfaces and muted text */
-  --color-surface: #0c1110;      /* cards and terminal background */
-  --color-border: #1a2421;       /* borders and dividers */
-  --color-text-muted: #8a9893;   /* secondary text */
+    /* Surfaces and muted text */
+    --color-surface: #0c1110; /* cards and terminal background */
+    --color-border: #1a2421; /* borders and dividers */
+    --color-text-muted: #8a9893;   /* secondary text */
+
+    --container-width: 1200px; /* max width of the content */
+
+    /* fluid type scale: clamp(min, preferred, max) */
+    --fs-small: clamp(0.75rem, 0.7rem + 0.2vw, 0.875rem);
+    --fs-body: clamp(1rem, 0.9rem + 0.3vw, 1.125rem);
+    --fs-lead: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+    --fs-name: clamp(2.5rem, 1.2rem + 4vw, 4.25rem);
+
+    --space-page: clamp(1rem, 0.5rem + 2vw, 2rem); /* side padding */
 }
