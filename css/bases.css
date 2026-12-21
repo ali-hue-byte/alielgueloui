@@ -1,7 +1,6 @@
 body {
   background-color: var(--color-bg);
-  background-image: radial-gradient(var(--color-border) 0px, transparent 2px); /* dot grid */
-  background-size: 24px 24px;   /* one dot every 24px */
+
   margin: 0;
   color: var(--color-text);
 }
@@ -17,4 +16,16 @@ body::before {
     color-mix(in srgb, var(--color-primary) 10%, transparent),
     transparent
   );
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(color-mix(in srgb, var(--color-text) 15%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, transparent 10%, #000 100%);
+  mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, transparent 35%, #000 100%);
 }
