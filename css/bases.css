@@ -1,9 +1,25 @@
 
+/* --------- headings --------- */
+h1, h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+}
+h3, h4, h5 {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+}
+
+
 body {
   background-color: var(--color-bg);
   margin: 0;
   color: var(--color-text-muted);
   font-size: var(--fs-body);
+  font-family: "Inter", sans-serif;
+}
+
+.technical{
+    font-family: "IBM Plex Mono", monospace;
 }
 
 body::before {
