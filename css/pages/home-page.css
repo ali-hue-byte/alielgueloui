@@ -63,6 +63,10 @@ main {
   font-size: var(--fs-lead);
 }
 
+.main-text {
+  font-size: var(--fs-body);
+}
+
 /*-------- Terminal window --------*/
 .terminal {
   flex: 1 1 20rem;
@@ -318,46 +322,32 @@ main {
   display: flex;
   gap: 2rem;
   justify-content: center;
-  align-items: stretch;
+  align-items: start;
   flex-wrap: wrap;
 }
 
-.about-card-content {
-  margin-top: 1rem;
-  padding: 1rem 2rem;
-}
 
-.about-card-content h3 {
-  margin-top: 0;
-  font-size: var(--fs-lead);
-}
-
-.main-text {
-  font-size: var(--fs-body);
-}
-
-.about .main-text,
-.about .about-card {
+.about .main-text {
   display: flex;
   flex-direction: column;
   flex: 1 1 20rem;
 }
 
-.about-card {
-  font-size: var(--fs-body);
-  background: color-mix(in srgb, var(--color-sec-bg) 70%, black);
-  padding: 1rem;
-  border-radius: 40px;
-  border: 1px solid var(--color-border);
-  box-shadow: 0 0 15px color-mix(in srgb, var(--color-primary) 14%, transparent);
+/* About terminal window */
+.about-terminal .terminal-body {
+  color: var(--color-text);
 }
 
-.about-card-content>* {
-  border-bottom: 1px solid var(--color-border);
-  margin-bottom: 1rem;
+.profile {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
 }
 
-.about-item {
-  display: flex;
-  gap: 1rem;
+.profile dt {
+  color: var(--color-primary);
+}
+
+.profile dd {
+  margin: 0;
 }
