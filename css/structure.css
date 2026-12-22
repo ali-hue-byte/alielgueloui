@@ -46,6 +46,12 @@ header a {
     font-size: var(--fs-small);
 }
 
+header .right-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
 header .socials{
     display: flex;
     align-items: center;

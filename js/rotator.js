@@ -2,7 +2,7 @@ const box = document.querySelector('.rotator');
 const words = [...box.querySelectorAll('.word')];
 let i = 0;
 
-const fit = w => box.style.width = w.offsetWidth + 'px'; // adaptes the box width to the given word
+const fit = w => box.style.width = (w.offsetWidth + 5) + 'px'; // adaptes the box width to the given word
 fit(words[0]);
 
 setInterval(() => {
