@@ -67,7 +67,10 @@ header .socials a {
     line-height: 0;
     padding: 10px;
 }
-
+header .socials a:hover,
+header .socials a:focus{
+    border-color: var(--color-text);
+}
 .icon {
     width: 28px;
     height: 28px;
