@@ -351,3 +351,35 @@ main {
 .profile dd {
   margin: 0;
 }
+
+.project{
+  background-color: var(--color-bg);
+  border-radius: 20px;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  overflow: hidden;
+  gap: 1rem;
+  flex-direction: column;
+  box-shadow: 0 0 40px color-mix(in srgb, var(--color-primary) 14%, transparent);
+  width: 50%;
+}
+
+.project > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.project > .text {
+  padding-inline: 2rem;
+}
+
+.project h3 {
+  color: var(--color-text);
+}
+
+.project p {
+  font-size: 1rem;
+}
