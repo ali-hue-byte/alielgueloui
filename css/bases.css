@@ -1,17 +1,16 @@
 /* --------- headings --------- */
 h1,
 h2 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: var(--font-heading);
   font-weight: 700;
 }
 
 h3,
 h4,
 h5 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: var(--font-heading);
   font-weight: 500;
 }
-
 
 body {
   box-sizing: border-box;
@@ -20,7 +19,7 @@ body {
   margin: 0;
   color: var(--color-text-muted);
   font-size: var(--fs-body);
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-body);
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -29,7 +28,7 @@ body {
 }
 
 .technical {
-  font-family: "IBM Plex Mono", monospace;
+  font-family: var(--font-mono);
 }
 
 body::before {
@@ -70,4 +69,43 @@ main {
   margin-inline: auto;
   /* centers main */
   padding-inline: var(--space-page);
+}
+
+/*-------- System status --------*/
+.system-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  letter-spacing: 0.1em;
+  color: var(--color-primary);
+  background: color-mix(in srgb, var(--color-primary) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-primary) 40%, transparent);
+  border-radius: 999px;
+  /* fully rounded pill */
+}
+
+/* Blinking dot */
+.system-status::before {
+  content: "";
+  width: 7px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 8px var(--color-primary);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .system-status::before {
+    animation: none;
+  }
 }

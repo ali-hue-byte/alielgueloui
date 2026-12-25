@@ -1,0 +1,12 @@
+.all-projects {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.all-projects > article {
+    flex: 1 0 40%;
+    min-width: min(100%, 300px); 
+}

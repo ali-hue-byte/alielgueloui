@@ -1,0 +1,78 @@
+/**
+ * File : projects.css
+ * Role : Styles and layout specific to projects cards.
+ */
+
+.project {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-bg);
+    border-radius: 20px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    overflow: hidden;
+    gap: 1rem;
+    flex-direction: column;
+    transition: transform 0.5s ease;
+    border: 1px solid var(--color-border);
+}
+
+.project>img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.project>.text {
+    padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.project h3 {
+    color: var(--color-text);
+    font-size: clamp(1rem, 0.85rem + 0.8vw, 1.4rem);
+}
+
+.project p {
+    font-size: clamp(0.8rem, 0.72rem + 0.35vw, 1rem);
+}
+
+a.project {
+    color: inherit;
+    text-decoration: none;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-text-muted);
+}
+
+.project .more {
+    position: relative;
+    display: inline-block;
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 4px;
+    font-family: var(--font-mono);
+    font-size: var(--fs-small);
+    color: var(--color-primary);
+}
+
+.project .more::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background: var(--color-primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.project:hover .more::after,
+.project:focus-visible .more::after {
+    transform: scaleX(1);
+}
