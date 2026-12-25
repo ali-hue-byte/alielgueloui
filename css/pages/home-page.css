@@ -12,6 +12,11 @@ main {
   justify-content: center;
 }
 
+main > section {
+  width: 100%; 
+  min-width: 0;   
+}
+
 /*-------- Rotating words --------*/
 .rotator {
   position: relative;
@@ -352,17 +357,39 @@ main {
   margin: 0;
 }
 
+/* ---------- Projects section ---------- */
+.latest-projects {
+  display: flex;
+  gap: 2rem;
+  width: 100%; 
+  min-width: 0;
+  overflow: hidden;
+  padding-block: 1rem;
+  margin-inline: calc(-1 * var(--space-page));
+  width: auto;
+}
+
+/* Each card slot: same size */
+.latest-projects > article {
+  display: flex;
+  flex: 0 0 min(60%, 500px);
+  min-width: 0;
+}
+
+
 .project{
+  width: 100%;
+  height: 100%;
   background-color: var(--color-bg);
   border-radius: 20px;
   display: flex;
   align-items: start;
-  justify-content: center;
+  justify-content: start;
   overflow: hidden;
   gap: 1rem;
   flex-direction: column;
-  box-shadow: 0 0 40px color-mix(in srgb, var(--color-primary) 14%, transparent);
-  width: 50%;
+  transition: transform 0.5s ease;
+  border: 1px solid var(--color-border);
 }
 
 .project > img {
@@ -373,13 +400,24 @@ main {
 }
 
 .project > .text {
-  padding-inline: 2rem;
+  padding-inline: clamp(1rem, 4vw, 2rem); 
 }
 
 .project h3 {
   color: var(--color-text);
+  font-size: clamp(1rem, 0.85rem + 0.8vw, 1.4rem);
 }
 
 .project p {
-  font-size: 1rem;
+  font-size: clamp(0.8rem, 0.72rem + 0.35vw, 1rem);
+}
+
+.latest-projects a.project {
+  color: inherit;
+  text-decoration: none;
+}
+
+.project:hover{
+  transform: translateY(-5px);
+  border-color: var(--color-text-muted);
 }

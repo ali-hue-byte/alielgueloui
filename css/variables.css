@@ -14,7 +14,7 @@
     --color-border: #1a2421; /* borders and dividers */
     --color-text-muted: #8a9893;   /* secondary text */
 
-    --container-width: 1200px; /* max width of the content */
+    --container-width: 1500px; /* max width of the content */
 
     /* fluid type scale: clamp(min, preferred, max) */
     --fs-small: clamp(0.75rem, 0.7rem + 0.2vw, 0.875rem);
